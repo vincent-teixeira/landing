@@ -1,0 +1,36 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+}
+```
+
+---
+
+## 📁 Structure finale
+```
+mon-projet/
+├── index.html
+├── images/
+│   ├── background.jpg
+│   ├── about.jpg
+│   ├── ambiance1.jpg
+│   ├── dish1.jpg
+│   ├── dish2.jpg
+│   ├── dish3.jpg
+│   ├── team1.jpg
+│   ├── team2.jpg
+│   └── team3.jpg
+├── css/
+│   ├── style.css
+│   ├── button.css
+│   ├── avatar.css
+│   └── container.css
+└── js/
+    └── main.js
